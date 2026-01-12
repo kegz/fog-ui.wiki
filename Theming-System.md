@@ -30,3 +30,56 @@ You can pass partial overrides:
 
 ```
 Overrides are merged using MUI’s theme utilities.
+
+## Examples:
+
+Theme exports
+```tsx
+import React from "react";
+import { ThemeContextProvider, ThemeContext } from "fog-ui";
+import { Button, Stack } from "@mui/material";
+
+function ThemeControls() {
+  const { toggleTheme, changePrimaryColor, mode, primaryColor } = React.useContext(ThemeContext);
+
+  return (
+    <Stack direction="row" spacing={2}>
+      <Button variant="contained" onClick={toggleTheme}>
+        Toggle theme (current: {mode})
+      </Button>
+      <Button variant="outlined" onClick={() => changePrimaryColor("#E91E63")}>
+        Primary color (current: {primaryColor})
+      </Button>
+    </Stack>
+  );
+}
+
+export default function App() {
+  return (
+    <ThemeContextProvider>
+      <ThemeControls />
+    </ThemeContextProvider>
+  );
+}
+```
+
+createFogTheme
+```tsx
+import React from "react";
+import { createFogTheme } from "fog-ui";
+import { ThemeProvider, CssBaseline, Button } from "@mui/material";
+
+const theme = createFogTheme({
+  palette: { primary: { main: "#123456" } },
+});
+
+export default function App() {
+  return (
+    <ThemeProvider theme={theme}>
+      <CssBaseline />
+      <Button variant="contained">Hello fog-ui</Button>
+    </ThemeProvider>
+  );
+}
+
+``
