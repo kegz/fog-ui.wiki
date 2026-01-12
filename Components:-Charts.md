@@ -1,3 +1,15 @@
+## Overview
+Chart components in fog-ui provide opinionated wrappers around data visualizations.
+They aim to make common analytics and reporting use cases easier without exposing low-level chart configuration.
+
+These components prioritize:
+- Readability over configurability
+- Sensible defaults for layout and labels
+- Clear separation between data and presentation
+
+Chart components are best suited for dashboards and analytical views where trends and proportions need to be communicated quickly and consistently.
+
+## Examples
 - TrendAnalyticsChart
 ```tsx
 import React from "react";
