@@ -1,3 +1,14 @@
+## Overview
+Template components define high-level layout and page structure patterns.
+They are intended to provide consistent scaffolding for application pages without enforcing business logic.
+
+These components typically include:
+- Navigation containers
+- Page headers and wrappers
+- Layout composition utilities
+
+Templates help standardize page structure while allowing application-specific content to remain flexible.
+## Examples
 - PageWrapper
 ```tsx
 import React from "react";
