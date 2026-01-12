@@ -13,7 +13,8 @@ npm install @mui/material @mui/system @emotion/react @emotion/styled
 ```
 
 ## Basic Usage
-```typescriptimport { FogThemeProvider } from "fog-ui";
+```tsx
+import { FogThemeProvider } from "fog-ui";
 import { PermissionCard } from "fog-ui";
 
 function App() {
