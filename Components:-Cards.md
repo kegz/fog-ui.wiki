@@ -1,3 +1,19 @@
+## Overview
+Cards in fog-ui provide structured, reusable containers for presenting grouped information and actions.
+They are designed to standardize common application patterns such as permission management, summary views, metric overviews, and filter-driven content blocks.
+
+These components focus on:
+- Clear visual hierarchy
+- Consistent spacing and actions
+- Explicit user interactions (view, edit, toggle)
+
+Cards are composable and data-driven, allowing applications to render complex UI states while keeping business logic outside the component layer.
+
+Use cards when you need:
+- Reusable summary blocks
+- Action-oriented UI elements
+- Consistent presentation of grouped data
+## Examples
 - CardView
 ```tsx
 import React from "react";
