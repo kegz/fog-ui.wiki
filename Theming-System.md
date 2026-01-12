@@ -19,7 +19,8 @@ fog-ui provides a centralized theming system built on MUI.
 ## Theme overrides
 
 You can pass partial overrides:
-```tsx<FogThemeProvider
+```tsx
+<FogThemeProvider
   overrides={{
     palette: {
       primary: { main: "#123456" }
@@ -29,5 +30,3 @@ You can pass partial overrides:
 
 ```
 Overrides are merged using MUI’s theme utilities.
----
-
