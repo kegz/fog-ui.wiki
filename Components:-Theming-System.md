@@ -1,7 +1,13 @@
-# Theming
+## Overview
+The theming system in fog-ui centralizes visual design decisions using Material UI’s theming APIs.
+It provides a shared theme context that ensures consistency across applications while allowing controlled customization.
 
-fog-ui provides a centralized theming system built on MUI.
+Key responsibilities:
+- Define default palette and typography
+- Support theme overrides
+- Enable runtime theme changes when required
 
+The theming system is foundational and should be used as the root wrapper for applications consuming fog-ui.
 ## FogThemeProvider
 
 `FogThemeProvider` wraps MUI’s ThemeProvider and applies:
