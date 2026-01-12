@@ -1,3 +1,14 @@
+## Overview
+Table components in fog-ui provide structured, data-driven representations of tabular data with optional nesting and interaction.
+They support complex data sets while maintaining readability and performance.
+
+Primary features include:
+- Configurable columns
+- Nested and expandable rows
+- Loading and empty states
+
+Tables are designed for data-heavy views where consistency, accessibility, and predictable behavior are critical.
+## Examples
 - DataTable
 ```tsx
 import React from "react";
