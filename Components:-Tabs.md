@@ -1,5 +1,14 @@
+## Overview
+Tab components provide a simple way to segment related content within a single view.
+They are intended to organize content without introducing routing complexity.
 
-## Tabs
+Tabs emphasize:
+- Clear content separation
+- Minimal configuration
+- Predictable rendering behavior
+
+They are best used when users need to switch between related datasets or views within the same context.
+## Examples
 Tabs (exported as Tabs but implemented as GenericTabs)
 ```tsx
 import React from "react";
