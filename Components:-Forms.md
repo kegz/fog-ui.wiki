@@ -1,3 +1,14 @@
+## Overview
+Form components in fog-ui provide flexible, schema-driven form generation built on MUI primitives.
+They are intended to reduce repetitive form wiring while remaining explicit and predictable.
+
+Key goals include:
+- Declarative field configuration
+- Consistent validation behavior
+- Clear separation of form state and submission logic
+
+Form components support common patterns such as search forms, modal forms, and dynamic field sets, while allowing consumers to control submission and side effects.
+## Examples
 - Form (exported as Form but implemented as GenericForm)
 ```tsx
 import React from "react";
