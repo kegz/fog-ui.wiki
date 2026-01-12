@@ -1,3 +1,14 @@
+## Overview
+Popup components encapsulate modal-style interactions such as confirmations, alerts, and form dialogs.
+They provide a consistent interaction model for temporary, focused user actions.
+
+Popups are designed to:
+- Be explicit about user intent
+- Avoid hidden side effects
+- Support configurable actions and content
+
+These components should be used for interruptive interactions that require user acknowledgment or decision-making.
+## Examples
 ```tsx
 import React from "react";
 import { Popup } from "fog-ui";
