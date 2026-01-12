@@ -10,3 +10,5 @@ npm run test
  - New components must include tests
  - Public APIs must be documented
 
+## Commit style
+Conventional commits are preferred.
